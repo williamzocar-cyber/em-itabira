@@ -1,0 +1,12 @@
+.next
+out
+node_modules
+pnpm-lock.yaml
+playwright-report
+test-results
+coverage
+supabase/.temp
+SPEC.md
+CLAUDE.md
+AGENTS.md
+public/vendor
