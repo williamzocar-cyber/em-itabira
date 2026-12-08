@@ -1,0 +1,659 @@
+{
+  "About": {
+    "description": "What Em Itabira is and the principles it follows.",
+    "sections": {
+      "contact": {
+        "body": "A question, an idea, a mistake? {email}",
+        "title": "Contact"
+      },
+      "contribute": {
+        "body": "Add a place you know, confirm the ones you visit (“Still there”), add a photo. Every contribution makes life easier for someone looking for a business in town.",
+        "title": "How can I help?"
+      },
+      "data": {
+        "body": "Place information is open data: Em Itabira’s place database is published under the Open Database License (ODbL 1.0). Some of the first places come from OpenStreetMap (© OpenStreetMap contributors).\n\nYou can ask for a copy of the database at the contact address.",
+        "title": "Data and licence"
+      },
+      "principles": {
+        "body": "- Free and ad-free. No sponsored listings, no paid promotion.\n- Your data is never sold or shared. No analytics or tracking tools.\n- No account needed to see the map. Your location is never sent to our server.\n- The code is open source (AGPL-3.0 licence).",
+        "title": "Principles"
+      },
+      "what": {
+        "body": "Em Itabira brings every shop and service provider of Itabira-MG onto one map: restaurants, bakeries, pharmacies, repair shops, salons and much more. Places are added and checked by volunteers.\n\nWe start with the whole municipality of Itabira, including Ipoema. New places arrive as the community contributes.",
+        "title": "What is Em Itabira?"
+      }
+    },
+    "title": "About"
+  },
+  "Add": {
+    "back": "Back",
+    "basics": {
+      "category": "Type of place",
+      "name": "Name of the place",
+      "namePlaceholder": "e.g. Padaria Pão Dourado",
+      "notPrivateHome": "This is not a private home",
+      "notPrivateHomeHint": "Private homes are never published, for everyone’s safety."
+    },
+    "cancel": "Cancel",
+    "contact": {
+      "cnpj": "CNPJ (optional)",
+      "delivery": "Offers delivery",
+      "faixa_preco": "Price range",
+      "hours": "Opening hours",
+      "instagram": "Instagram (@username)",
+      "telefone": "Phone",
+      "unknown": "I don’t know",
+      "website": "Website",
+      "whatsapp": "WhatsApp (digits only, with area code)"
+    },
+    "details": {
+      "directions": "How to get in (optional)",
+      "directionsPlaceholder": "e.g. On the square corner, green door.",
+      "inLanguage": "In {language}",
+      "notes": "Notes (optional)",
+      "otherLanguages": "Add in another language"
+    },
+    "draftRestored": "Draft restored.",
+    "duplicates": {
+      "body": "These places of the same type are within 50 m:",
+      "continue": "No, it’s a different place",
+      "open": "View",
+      "title": "Is this place already on the map?"
+    },
+    "hours": {
+      "addRange": "Add a time range",
+      "closed": "Closed",
+      "closes": "Closes",
+      "copyToAll": "Copy Monday to every day",
+      "custom": "Day by day",
+      "opens": "Opens",
+      "overnightHint": "A closing time before the opening time means “after midnight”.",
+      "removeRange": "Remove this time range"
+    },
+    "location": {
+      "address": "Address (optional)",
+      "addressHint": "Suggested from the location; you can edit it.",
+      "bairro": "Neighbourhood (optional)",
+      "cep": "Postal code (optional)",
+      "city": "City",
+      "help": "Move the map so the pin sits right on the entrance.",
+      "pin": "Place location",
+      "useMine": "Use my location"
+    },
+    "next": "Next",
+    "save": "Save the place",
+    "saving": "Saving…",
+    "startOver": "Start over",
+    "stepOf": "Step {current} of {total}",
+    "steps": {
+      "basics": "Basics",
+      "contact": "Contact",
+      "details": "Details",
+      "location": "Location"
+    },
+    "thanks": {
+      "addAnother": "Add another place",
+      "body": "The place is already on the map as “unverified”. It becomes verified as others confirm it.",
+      "title": "Thank you!",
+      "viewPlace": "See it on the map"
+    },
+    "title": "Add a place",
+    "validation": {
+      "categoryRequired": "Choose a type of place.",
+      "cnpjInvalid": "The CNPJ must have 14 digits.",
+      "hoursInvalid": "Each range needs different opening and closing times.",
+      "invalidPhone": "Digits only, with area code (10 to 15 digits).",
+      "nameLength": "Between 2 and 120 characters.",
+      "noLinks": "Links aren’t allowed.",
+      "notPrivateHomeRequired": "Tick this box to continue.",
+      "tooLong": "{max} characters at most."
+    }
+  },
+  "AddErrors": {
+    "contains_link": "Links aren’t allowed in the text.",
+    "generic": "Saving failed. Your draft is kept; please try again.",
+    "invalid_location": "Invalid location.",
+    "muted": "Your account is temporarily restricted.",
+    "not_authenticated": "Your session expired. Please sign in again.",
+    "offline": "No connection.",
+    "private_home_not_confirmed": "Confirm that this is not a private home.",
+    "rate_limited": "You’ve reached today’s limit for new places. Thank you, come back tomorrow!"
+  },
+  "Admin": {
+    "add": "Make moderator",
+    "confirmRemove": "Remove {email} as moderator?",
+    "done": "Saved.",
+    "emailHint": "The person must have signed in to Em Itabira once.",
+    "emailLabel": "Email of the new moderator",
+    "empty": "No moderators yet.",
+    "error": "The list could not be loaded.",
+    "intro": "Moderators can act everywhere. They see the moderation panel in the menu.",
+    "link": "Administration",
+    "loading": "Loading…",
+    "moderators": "Moderators",
+    "notAllowed": "This page is for administrators only.",
+    "regions": "Limited to: {regions}",
+    "remove": "Remove",
+    "removeLabel": "Remove {email} as moderator",
+    "role": { "admin": "Admin", "moderator": "Moderator" },
+    "title": "Administration"
+  },
+  "AdminErrors": {
+    "generic": "Something went wrong. Try again.",
+    "invalid_rows": "The file could not be read.",
+    "is_admin": "Administrators cannot be changed here.",
+    "not_allowed": "You cannot do this.",
+    "not_found": "No account with this email. Ask them to sign in once first.",
+    "too_many_rows": "At most 500 rows per upload. Split the file."
+  },
+  "AdminImport": {
+    "cancel": "Cancel",
+    "checking": "Checking the file…",
+    "columns": "Required columns: name, category, lat, lng. Optional: address, bairro, cep, city, country_code, whatsapp, telefone, instagram, website, delivery, cnpj, faixa_preco, notes, osm_ref. Comma or semicolon separated. At most {max} rows.",
+    "confirm": "Import {count} places",
+    "done": "{count} places added. They show on the map as “unverified”.",
+    "fileErrors": {
+      "empty": "The file has no rows.",
+      "missing_columns": "Missing columns: {columns}",
+      "too_many_rows": "At most {max} rows per upload. Split the file.",
+      "unreadable": "The file could not be read."
+    },
+    "fileLabel": "CSV file",
+    "importing": "Importing…",
+    "intro": "Upload the field team’s list or the file made by the OpenStreetMap script (pnpm import:osm). You see a preview first: nothing is saved until you confirm.",
+    "license": "Places with an osm_ref come from OpenStreetMap (ODbL). Their card links to the source.",
+    "line": "Row {line}",
+    "nothingToAdd": "No new places to add.",
+    "outcome": {
+      "duplicate": "A place of the same type is within 50 m: {match}",
+      "exists": "Already imported: {match}",
+      "invalid": "Error: {reason}"
+    },
+    "reason": {
+      "contains_link": "contains a link",
+      "invalid_category": "unknown category",
+      "invalid_location": "invalid coordinates",
+      "invalid_name": "the name must be 2–120 characters",
+      "invalid_osm_ref": "invalid osm_ref",
+      "invalid_value": "invalid value"
+    },
+    "skippedTitle": "Rows that will not be added",
+    "summary": "{add} to add · {exists} already there · {duplicate} possible duplicates · {invalid} with errors",
+    "title": "Bulk import (CSV)"
+  },
+  "Auth": {
+    "account": "My account",
+    "callbackFailed": "This link has expired or was already used. Ask for a new one, or use the code you received.",
+    "callbackWorking": "Signing you in…",
+    "checkEmail": "Check your email",
+    "codeLabel": "6-digit code",
+    "emailLabel": "Email address",
+    "genericError": "Something went wrong. Please try again.",
+    "google": "Continue with Google",
+    "intro": "No password: we email you a link and a code.",
+    "invalidCode": "Wrong or expired code.",
+    "invalidEmail": "Invalid email address.",
+    "or": "or",
+    "otherEmail": "Use another address",
+    "privacy": "We only ask for your email. No ads or tracking in the app.",
+    "requiredToAdd": "Sign in to add a place.",
+    "resend": "Send the email again",
+    "sendLink": "Send me a link",
+    "sending": "Sending…",
+    "sentTo": "We sent a link and a code to {email}. Open the link, or type the code here.",
+    "signOut": "Sign out",
+    "title": "Sign in",
+    "tooMany": "Too many attempts. Try again in a few minutes.",
+    "verify": "Verify",
+    "verifying": "Checking…"
+  },
+  "Card": {
+    "access": "How to get in",
+    "accessibility": "Accessibility",
+    "addedBy": "Added by: {name}",
+    "cleanliness": "Cleanliness",
+    "close": "Close",
+    "closedDay": "Closed",
+    "contact": "Contact",
+    "delivery": "Offers delivery",
+    "details": "See details",
+    "directions": "Directions",
+    "hours": "Opening hours",
+    "instagram": "Instagram",
+    "lastUpdate": "Last updated: {date}",
+    "linkCopied": "Link copied",
+    "noRatings": "No ratings yet.",
+    "noTranslation": "No translation in your language.",
+    "notes": "Notes",
+    "phone": "Phone",
+    "photos": "Photos",
+    "priceRange": "Price range: {range}",
+    "ratingCount": "{count, plural, one {# vote} other {# votes}}",
+    "ratingValue": "{value} out of 5",
+    "ratings": "Ratings",
+    "safety": "Feeling safe",
+    "share": "Share",
+    "sourceOsm": "Source: <link>OpenStreetMap contributors</link> (ODbL)",
+    "today": "Today",
+    "volunteer": "Volunteer",
+    "website": "Website",
+    "whatsapp": "WhatsApp"
+  },
+  "Categories": {
+    "academia": "Gym",
+    "banco": "Bank",
+    "clinica_saude": "Clinic / health",
+    "construcao": "Building supplies",
+    "diarista_limpeza": "Cleaner / housekeeping",
+    "eletricista": "Electrician",
+    "encanador": "Plumber",
+    "farmacia": "Pharmacy",
+    "hotel_pousada": "Hotel / guesthouse",
+    "lanchonete": "Snack bar",
+    "loja_geral": "Shop",
+    "loja_roupas": "Clothing shop",
+    "mercado_supermercado": "Market / supermarket",
+    "oficina_mecanica": "Car repair shop",
+    "outro": "Other",
+    "padaria": "Bakery",
+    "pet": "Pet shop / vet",
+    "restaurante": "Restaurant",
+    "salao_beleza": "Beauty salon",
+    "servicos_gerais": "General services"
+  },
+  "City": {
+    "count": "{count, plural, one {# place} other {# places}} added by the community",
+    "description": "{count, plural, one {# shop or service} other {# shops and services}} in {city}: restaurants, bakeries, pharmacies, repair shops and more, with address and opening hours.",
+    "empty": "No places recorded here yet.",
+    "mapLabel": "Map of places in {city}",
+    "openMap": "Open on the map",
+    "otherCities": "Other cities",
+    "title": "Shops and services in {city}"
+  },
+  "Community": {
+    "approve": "Approve",
+    "cancel": "Cancel",
+    "confirmTitle": "Is this place still there?",
+    "confirmedRecently": "You gave your opinion in the last 30 days.",
+    "edit": "Edit",
+    "emptyValue": "(empty)",
+    "fields": {
+      "address": "Address",
+      "bairro": "Neighbourhood",
+      "category": "Type",
+      "cep": "Postal code",
+      "city": "City",
+      "cnpj": "CNPJ",
+      "delivery": "Delivery",
+      "directions": "Directions",
+      "faixa_preco": "Price range",
+      "hours": "Day-by-day hours",
+      "hours_type": "Hours",
+      "instagram": "Instagram",
+      "location": "Location",
+      "name": "Name",
+      "notes": "Notes",
+      "telefone": "Phone",
+      "website": "Website",
+      "whatsapp": "WhatsApp"
+    },
+    "hoursChanged": "Hours changed",
+    "locationChanged": "Pin moved",
+    "no": "No",
+    "noLongerValid": "No longer there",
+    "rate": "Rate",
+    "rateTitle": "Your rating",
+    "ratingIncomplete": "Choose a score for each criterion.",
+    "ratingSaved": "Rating saved. Thank you!",
+    "reasons": {
+      "closed_permanently": "Permanently closed",
+      "inappropriate_photo": "Inappropriate photo",
+      "other": "Other",
+      "private_home": "It’s a private home",
+      "spam": "Spam",
+      "wrong_info": "Wrong information",
+      "wrong_location": "Wrong location"
+    },
+    "reject": "Reject",
+    "report": "Report",
+    "reportDetails": "Details (optional)",
+    "reportSent": "Thank you, a moderator will take a look.",
+    "reportTitle": "Report a problem",
+    "saveRating": "Save rating",
+    "sendReport": "Send",
+    "sending": "Sending…",
+    "signInToHelp": "Sign in to confirm, rate or edit this place.",
+    "stars": "{count, plural, one {# star} other {# stars}}",
+    "stillValid": "Still there",
+    "suggestedBy": "Suggested by {name}",
+    "suggestionsIntro": "You confirmed this place: help check these suggestions.",
+    "suggestionsTitle": "Suggested changes",
+    "thanksConfirm": "Thank you! Your confirmation helps others.",
+    "thanksNegative": "Thanks for letting us know.",
+    "voteRecorded": "Thanks, your vote is recorded.",
+    "yes": "Yes"
+  },
+  "CommunityErrors": {
+    "already_confirmed": "You already gave your opinion on this place in the last 30 days.",
+    "already_reported": "You already reported this problem.",
+    "contains_link": "Links aren’t allowed in the text.",
+    "generic": "Something went wrong. Please try again.",
+    "muted": "Your account is temporarily restricted.",
+    "no_changes": "You didn’t change anything.",
+    "not_allowed": "You can’t do that.",
+    "not_authenticated": "Your session expired. Please sign in again.",
+    "not_found": "This place no longer exists.",
+    "offline": "No connection.",
+    "own_place": "You can’t confirm a place you added.",
+    "rate_limited": "Daily limit reached. Try again tomorrow."
+  },
+  "Edit": {
+    "applied": "Changes published. Thank you!",
+    "backToPlace": "Back to the place",
+    "introMember": "Your changes are sent as a suggestion and checked by the community before going live.",
+    "introTrusted": "Trusted member: your changes go live right away (history is kept).",
+    "moveMap": "Move the map if the location is wrong.",
+    "save": "Save changes",
+    "saving": "Saving…",
+    "suggested": "Thank you! Your suggestion will be checked.",
+    "title": "Edit place"
+  },
+  "Filters": {
+    "apply": "Show results",
+    "button": "Filters",
+    "buttonCount": "Filters ({count})",
+    "categories": "Type of place",
+    "chips": { "label": "Quick filters" },
+    "close": "Close filters",
+    "includeClosed": "Show closed places",
+    "openNow": "Open now",
+    "other": "Other",
+    "reset": "Reset",
+    "title": "Filters",
+    "verifiedOnly": "Verified places only"
+  },
+  "Footer": { "label": "Site links", "source": "Source code" },
+  "Guidelines": {
+    "description": "What can be added to Em Itabira and how to keep the map reliable.",
+    "sections": {
+      "accuracy": {
+        "body": "- Write what you know or have seen; if unsure, choose “I don't know”.\n- Keep information short and clear: address, neighbourhood, phone.\n- If a place has closed or something is wrong, say “No longer there” or suggest an edit.",
+        "title": "Accurate, up-to-date information"
+      },
+      "homes": {
+        "body": "Every place on the map is public. For everyone's safety, never add a private home, a personal address or a place only open to friends and family. If you see one, use “Report”: moderators will hide it.",
+        "title": "No private homes"
+      },
+      "license": {
+        "body": "The place information you add or edit becomes part of Em Itabira’s open database and is shared under the Open Database License (ODbL 1.0). So do not copy information from other maps or websites: write what you know or have seen.",
+        "title": "Licence of contributions"
+      },
+      "moderation": {
+        "body": "Moderators are volunteers. They review reports, edit suggestions and photos, and can close or hide a place. Every moderation action is logged.",
+        "title": "Moderation"
+      },
+      "photos": {
+        "body": "Only upload photos of the shop front, the entrance or the inside of the business. Photos showing faces, personal information or number plates are rejected. Every photo is checked by a moderator before it is published.",
+        "title": "Photos"
+      },
+      "respect": {
+        "body": "Em Itabira is a community project. Ads, links, hurtful or discriminatory content are removed. Accounts that repeatedly break the rules can be muted for a while.",
+        "title": "Respect"
+      },
+      "what": {
+        "body": "Any shop or service provider open to the public in Itabira: restaurants, snack bars, bakeries, supermarkets, pharmacies, clinics, repair shops, salons, hotels and guesthouses, banks, gyms, shops and services in general.",
+        "title": "What can be added?"
+      }
+    },
+    "title": "Community guidelines"
+  },
+  "Install": {
+    "appName": "Em Itabira",
+    "body": "Add Em Itabira to your home screen: it opens like an app and works even offline.",
+    "install": "Install",
+    "ios": "On iPhone: tap “Share”, then “Add to Home Screen”.",
+    "later": "Later",
+    "title": "Install Em Itabira"
+  },
+  "List": {
+    "collapse": "Collapse list",
+    "count": "{count, plural, =0 {No places} one {# place} other {# places}}",
+    "empty": "No places nearby yet. Know one? Add it so others can benefit too.",
+    "emptyFiltered": "No places match these filters.",
+    "expand": "Show list",
+    "title": "Nearby places"
+  },
+  "LocaleSwitcher": {
+    "label": "Language",
+    "names": {
+      "en": "English",
+      "fr": "Français",
+      "pt-BR": "Português (Brasil)",
+      "tr": "Türkçe"
+    }
+  },
+  "Map": {
+    "attributionData": "Data from",
+    "dismiss": "Dismiss message",
+    "error": "Could not load places. Check your connection.",
+    "label": "Map of shops and services",
+    "loading": "Loading places…",
+    "locationUnavailable": "Location unavailable: the map is centred on Itabira.",
+    "myLocation": "My location",
+    "tooMany": "Zoom in to see every place in this area."
+  },
+  "Menu": {
+    "about": "About",
+    "close": "Close menu",
+    "guidelines": "Community guidelines",
+    "map": "Map",
+    "open": "Open menu",
+    "privacy": "Privacy",
+    "promise": "Free, no ads, no tracking.",
+    "tagline": "Shops and services of Itabira, near you.",
+    "title": "Menu"
+  },
+  "Metadata": {
+    "description": "A community map of the shops and service providers of Itabira-MG: restaurants, bakeries, pharmacies, repair shops and much more.",
+    "ogAlt": "Em Itabira — shops and services of Itabira-MG",
+    "title": "Em Itabira — shops and services of Itabira-MG"
+  },
+  "Moderation": {
+    "accept": "Resolve",
+    "after": "After",
+    "approve": "Approve",
+    "approvedSuggestion": "Approved suggestion",
+    "before": "Before",
+    "by": "By {name}",
+    "confirmations": "{count, plural, =0 {No confirmations} one {# confirmation} other {# confirmations}}",
+    "directEdit": "Direct edit",
+    "dismiss": "Dismiss",
+    "done": "Done.",
+    "empty": "Nothing to review here. Thank you!",
+    "error": "Could not load the list.",
+    "hide": "Hide",
+    "link": "Moderation panel",
+    "loading": "Loading…",
+    "makeCover": "Make cover photo",
+    "markClosed": "Permanently closed",
+    "mute": "Mute for 7 days",
+    "notAllowed": "This page is for moderators only.",
+    "openPlace": "View place",
+    "photoAlt": "Pending photo for {name}",
+    "placeStatus": "Status: {status}",
+    "reject": "Reject",
+    "rejectReason": "Reason for rejecting (optional)",
+    "reopen": "Still open (verified)",
+    "revert": "Undo this change",
+    "tabs": {
+      "maybe_closed": "Maybe closed",
+      "photos": "Photos",
+      "reports": "Reports",
+      "suggestions": "Suggestions",
+      "unverified": "Unverified"
+    },
+    "title": "Moderation",
+    "verify": "Verify"
+  },
+  "ModerationErrors": {
+    "cannot_revert": "This change can’t be undone.",
+    "generic": "Something went wrong. Please try again.",
+    "not_allowed": "You can’t do that here.",
+    "not_found": "This item was already handled.",
+    "too_many_photos": "This place already has 10 photos."
+  },
+  "NotFound": { "back": "Back to home", "title": "Page not found" },
+  "Offline": {
+    "banner": "Offline – showing saved data (last updated: {date})",
+    "bannerNoData": "Offline",
+    "notSaved": "This place wasn’t opened on this device before: it isn’t available offline.",
+    "pending": "{count, plural, one {# item waiting to be sent} other {# items waiting to be sent}}",
+    "queuedPhotos": "Photos can’t be sent offline; add them later from the place page.",
+    "queuedPlace": "You’re offline: the place is kept on this device and will be sent once you’re back online.",
+    "queuedRating": "Offline: your rating will be sent once you’re back online.",
+    "queuedVote": "Offline: your answer will be sent once you’re back online.",
+    "syncFailed": "A waiting item was refused: {reason}",
+    "synced": "{count, plural, one {# item was sent} other {# items were sent}} once back online."
+  },
+  "Open": {
+    "always": "Open 24/7",
+    "closed": "Closed",
+    "closedOpensOn": "Closed · opens {day} at {time}",
+    "closedOpensToday": "Closed · opens at {time}",
+    "open": "Open",
+    "openUntil": "Open · until {time}",
+    "unknown": "Hours unknown"
+  },
+  "Photos": {
+    "add": "Add a photo",
+    "alt": "Photo of {name}",
+    "choose": "Choose a photo",
+    "generic": "Upload failed. Please try again.",
+    "isCover": "Cover",
+    "makeCover": "Make cover photo",
+    "moveEarlier": "Move earlier",
+    "moveLater": "Move later",
+    "muted": "Your account is temporarily restricted.",
+    "privacy": "The GPS position and other data in the photo are removed on your device, before upload.",
+    "processing": "Preparing the photo…",
+    "rate_limited": "You’ve reached the limit of 20 photos a day.",
+    "remove": "Remove photo",
+    "selected": "{count, plural, one {# photo selected} other {# photos selected}}",
+    "unsupported": "This image format isn’t supported.",
+    "uploadFailed": "The place is saved, but the photos failed to upload. Add them from the place page.",
+    "uploaded": "Thank you! The photo will appear once a moderator approves it.",
+    "warning": "Please don’t upload photos showing faces, personal information or number plates.",
+    "wizardHint": "Photos are uploaded after the place is saved."
+  },
+  "PlaceDetail": {
+    "backToMap": "Back to the map",
+    "cityLink": "More places in {city}",
+    "error": "Could not load this place. Check your connection.",
+    "loading": "Loading…",
+    "notFound": "This place doesn’t exist or was removed.",
+    "showOnMap": "Show on map"
+  },
+  "PlaceModeration": {
+    "confirmHide": "Hide this place? It leaves the map, search and the city page. Moderators still see it and can bring it back.",
+    "current": "Status: {status}",
+    "done": "Saved.",
+    "onlyModerators": "Only moderators see this part.",
+    "title": "Moderation",
+    "unhide": "Unhide"
+  },
+  "Privacy": {
+    "description": "What data Em Itabira collects, what it does not collect, and your rights.",
+    "sections": {
+      "controller": {
+        "body": "Em Itabira is a community project run by {controller}. Contact: {email}",
+        "title": "Data controller"
+      },
+      "cookies": {
+        "body": "We only keep what is needed on your device: your sign-in session, language, settings and recently viewed places for offline use. Vercel may set a security cookie to protect the site from bots. With no tracking cookies, no consent banner is needed.",
+        "title": "Cookies and local storage"
+      },
+      "data": {
+        "body": "- Account: your email address (or the one of your Google account) and, if you like, a display name.\n- Contributions: places you add, confirmations, ratings, edit suggestions, photos and reports. They are linked to your account.\n- Technical logs: our hosting providers may keep short-lived request logs (such as IP addresses) for security.",
+        "title": "Data we collect"
+      },
+      "notCollected": {
+        "body": "- Your location is never sent to our server or stored. Nearby places are sorted on your device; the map area we ask for is rounded to about 100 m.\n- Exception: when you add a place, the point you choose on the map is sent to save the place and find its address. If you allowed location access, the map opens where you are.\n- Your settings and chosen city stay on your device.\n- No analytics, advertising or tracking tools in the app (for sign-in emails, see “Service providers”). Your data is never sold or shared.",
+        "title": "What we do not collect"
+      },
+      "processors": {
+        "body": "- Supabase (database, sign-in, photos): servers in São Paulo, Brazil.\n- Vercel: website hosting and security.\n- Brevo: sending sign-in emails. Brevo may record that the email was opened and its link clicked. We do not use this data for advertising or profiling. Instead of clicking, you can type the 6-digit code.\n- OpenFreeMap (map tiles) and OpenStreetMap Nominatim (address search): they receive the map area shown, the text you search for or the point you choose when adding a place. As with any request, they also see your IP address.\n- Google, only if you choose to sign in with Google.",
+        "title": "Service providers"
+      },
+      "public": {
+        "body": "Places you add, approved photos and your display name are public. Your email address is never shown.",
+        "title": "What is public"
+      },
+      "purpose": {
+        "body": "Account data is used to provide the service: signing in, crediting your contributions, preventing abuse (LGPD, art. 7, I and IX). An account is optional: the map works without one.",
+        "title": "Purpose and legal basis"
+      },
+      "retention": {
+        "body": "Your data is kept until you delete your account. Your personal data is then erased; places you added and your approved photos stay on the map without your name (“Volunteer”). Your edit suggestions and reports also stay, no longer linked to your account. To have a photo removed, write to us.",
+        "title": "How long we keep data"
+      },
+      "rights": {
+        "body": "From your profile you can download your data (JSON) and delete your account. For access, correction, erasure, objection and your other rights under the LGPD, write to us: {email}. You can also complain to the National Data Protection Authority, the ANPD (gov.br/anpd).",
+        "title": "Your rights"
+      }
+    },
+    "title": "Privacy policy",
+    "updated": "Last updated: 8 December 2026"
+  },
+  "Profile": {
+    "contributions": "{count, plural, =0 {No accepted contributions yet} one {# accepted contribution} other {# accepted contributions}}",
+    "displayName": "Display name (optional)",
+    "displayNameHint": "Leave empty to appear as “{fallback}”.",
+    "displayNameInvalid": "60 characters at most, no links.",
+    "email": "Email",
+    "language": "Preferred language",
+    "loadError": "Your profile could not be loaded. Sign out, then sign in again.",
+    "myPlaces": "Places I added",
+    "noPlaces": "You haven’t added a place yet.",
+    "save": "Save",
+    "saveError": "Could not save. Please try again.",
+    "saved": "Saved.",
+    "saving": "Saving…",
+    "title": "My profile",
+    "volunteerName": "Volunteer #{number}",
+    "welcome": "Welcome! Choose how others see you."
+  },
+  "ProfileData": {
+    "cancel": "Cancel",
+    "delete": "Delete my account",
+    "deleteConfirm": "Permanently delete your account? This cannot be undone.",
+    "deleteConfirmButton": "Yes, delete",
+    "deleteError": "Deletion failed. Please try again.",
+    "deleteHint": "Your personal data is deleted. Places you added stay, shown as “Volunteer”.",
+    "deleting": "Deleting…",
+    "download": "Download my data",
+    "downloadError": "Download failed. Please try again.",
+    "downloadHint": "A JSON file with everything Em Itabira knows about you.",
+    "title": "My data"
+  },
+  "RootRedirect": { "choose": "Choose your language" },
+  "Search": {
+    "addresses": "Addresses",
+    "attribution": "Addresses © OpenStreetMap",
+    "clear": "Clear search",
+    "label": "Search",
+    "noResults": "No results.",
+    "placeholder": "Place or address",
+    "places": "Places",
+    "searching": "Searching…"
+  },
+  "StaticPage": { "contact": "Write to {email}" },
+  "Status": {
+    "closed": "Permanently closed",
+    "hidden": "Hidden",
+    "maybe_closed": "May be closed",
+    "stale": "Not confirmed for a long time",
+    "unverified": "Unverified",
+    "verified": "Verified",
+    "verifiedAgo": "Verified · {ago}"
+  }
+}

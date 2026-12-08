@@ -1,0 +1,659 @@
+{
+  "About": {
+    "description": "Em Itabira nedir ve hangi ilkeleri izler.",
+    "sections": {
+      "contact": {
+        "body": "Bir sorunuz, fikriniz, bir hata mı var? {email}",
+        "title": "İletişim"
+      },
+      "contribute": {
+        "body": "Bildiğiniz bir yeri ekleyin, ziyaret ettiklerinizi onaylayın (“Hâlâ orada”), bir fotoğraf ekleyin. Her katkı, şehirde bir işletme arayan birinin hayatını kolaylaştırır.",
+        "title": "Nasıl yardımcı olabilirim?"
+      },
+      "data": {
+        "body": "Yer bilgileri açık veridir: Em Itabira yer veritabanı Açık Veritabanı Lisansı (ODbL 1.0) altında yayımlanır. İlk yerlerin bir kısmı OpenStreetMap’ten gelir (© OpenStreetMap katılımcıları).\n\nVeritabanının bir kopyasını iletişim adresinden isteyebilirsiniz.",
+        "title": "Veri ve lisans"
+      },
+      "principles": {
+        "body": "- Ücretsiz ve reklamsız. Sponsorlu liste, ücretli tanıtım yok.\n- Verileriniz asla satılmaz veya paylaşılmaz. Analiz veya takip aracı yok.\n- Haritayı görmek için hesap gerekmez. Konumunuz asla sunucumuza gönderilmez.\n- Kod açıktır (AGPL-3.0 lisansı).",
+        "title": "İlkeler"
+      },
+      "what": {
+        "body": "Em Itabira, Itabira-MG’nin tüm dükkânlarını ve hizmet sağlayıcılarını tek bir haritada toplar: restoranlar, fırınlar, eczaneler, tamirciler, kuaförler ve çok daha fazlası. Yerler gönüllüler tarafından eklenir ve doğrulanır.\n\nIpoema dahil tüm Itabira belediyesiyle başlıyoruz. Topluluk katkıda bulundukça yeni yerler eklenir.",
+        "title": "Em Itabira nedir?"
+      }
+    },
+    "title": "Hakkında"
+  },
+  "Add": {
+    "back": "Geri",
+    "basics": {
+      "category": "Yer türü",
+      "name": "Yerin adı",
+      "namePlaceholder": "ör. Padaria Pão Dourado",
+      "notPrivateHome": "Bu özel bir ev değil",
+      "notPrivateHomeHint": "Herkesin güvenliği için özel evler asla yayımlanmaz."
+    },
+    "cancel": "İptal",
+    "contact": {
+      "cnpj": "CNPJ (isteğe bağlı)",
+      "delivery": "Teslimat yapıyor",
+      "faixa_preco": "Fiyat aralığı",
+      "hours": "Çalışma saatleri",
+      "instagram": "Instagram (@kullanıcı)",
+      "telefone": "Telefon",
+      "unknown": "Bilmiyorum",
+      "website": "Web sitesi",
+      "whatsapp": "WhatsApp (yalnızca rakam, alan koduyla)"
+    },
+    "details": {
+      "directions": "Nasıl girilir (isteğe bağlı)",
+      "directionsPlaceholder": "ör. Meydanın köşesinde, yeşil kapı.",
+      "inLanguage": "{language} dilinde",
+      "notes": "Notlar (isteğe bağlı)",
+      "otherLanguages": "Başka bir dilde ekle"
+    },
+    "draftRestored": "Taslak geri yüklendi.",
+    "duplicates": {
+      "body": "Aynı türden bu yerler 50 m içinde:",
+      "continue": "Hayır, farklı bir yer",
+      "open": "Gör",
+      "title": "Bu yer zaten haritada mı?"
+    },
+    "hours": {
+      "addRange": "Saat aralığı ekle",
+      "closed": "Kapalı",
+      "closes": "Kapanış",
+      "copyToAll": "Pazartesiyi her güne kopyala",
+      "custom": "Gün gün",
+      "opens": "Açılış",
+      "overnightHint": "Kapanış saatinin açılış saatinden önce olması “gece yarısından sonra” demektir.",
+      "removeRange": "Bu aralığı kaldır"
+    },
+    "location": {
+      "address": "Adres (isteğe bağlı)",
+      "addressHint": "Konumdan önerildi; düzenleyebilirsiniz.",
+      "bairro": "Mahalle (isteğe bağlı)",
+      "cep": "Posta kodu (isteğe bağlı)",
+      "city": "Şehir",
+      "help": "Haritayı, iğne tam girişin üstünde olacak şekilde hareket ettirin.",
+      "pin": "Yerin konumu",
+      "useMine": "Konumumu kullan"
+    },
+    "next": "İleri",
+    "save": "Yeri kaydet",
+    "saving": "Kaydediliyor…",
+    "startOver": "Baştan başla",
+    "stepOf": "Adım {current} / {total}",
+    "steps": {
+      "basics": "Temel bilgiler",
+      "contact": "İletişim",
+      "details": "Ayrıntılar",
+      "location": "Konum"
+    },
+    "thanks": {
+      "addAnother": "Başka bir yer ekle",
+      "body": "Yer haritada “doğrulanmadı” olarak görünüyor. Başkaları onayladıkça doğrulanmış olur.",
+      "title": "Teşekkürler!",
+      "viewPlace": "Haritada gör"
+    },
+    "title": "Yer ekle",
+    "validation": {
+      "categoryRequired": "Bir yer türü seçin.",
+      "cnpjInvalid": "CNPJ 14 haneli olmalıdır.",
+      "hoursInvalid": "Her aralıkta açılış ve kapanış saatleri farklı olmalıdır.",
+      "invalidPhone": "Yalnızca rakam, alan koduyla (10 ila 15 hane).",
+      "nameLength": "2 ile 120 karakter arasında.",
+      "noLinks": "Bağlantılara izin verilmez.",
+      "notPrivateHomeRequired": "Devam etmek için bu kutuyu işaretleyin.",
+      "tooLong": "En fazla {max} karakter."
+    }
+  },
+  "AddErrors": {
+    "contains_link": "Metinde bağlantılara izin verilmez.",
+    "generic": "Kaydetme başarısız oldu. Taslağınız saklandı; tekrar deneyin.",
+    "invalid_location": "Geçersiz konum.",
+    "muted": "Hesabınız geçici olarak kısıtlandı.",
+    "not_authenticated": "Oturumunuzun süresi doldu. Tekrar giriş yapın.",
+    "offline": "Bağlantı yok.",
+    "private_home_not_confirmed": "Bunun özel bir ev olmadığını onaylayın.",
+    "rate_limited": "Bugünkü yeni yer sınırına ulaştınız. Teşekkürler, yarın tekrar gelin!"
+  },
+  "Admin": {
+    "add": "Moderatör yap",
+    "confirmRemove": "{email} moderatörlükten çıkarılsın mı?",
+    "done": "Kaydedildi.",
+    "emailHint": "Kişinin Em Itabira’ya bir kez giriş yapmış olması gerekir.",
+    "emailLabel": "Yeni moderatörün e-postası",
+    "empty": "Henüz moderatör yok.",
+    "error": "Liste yüklenemedi.",
+    "intro": "Moderatörler her yerde işlem yapabilir. Menüde moderasyon panelini görürler.",
+    "link": "Yönetim",
+    "loading": "Yükleniyor…",
+    "moderators": "Moderatörler",
+    "notAllowed": "Bu sayfa yalnızca yöneticiler içindir.",
+    "regions": "Sınırlı: {regions}",
+    "remove": "Kaldır",
+    "removeLabel": "{email} moderatörlükten çıkar",
+    "role": { "admin": "Yönetici", "moderator": "Moderatör" },
+    "title": "Yönetim"
+  },
+  "AdminErrors": {
+    "generic": "Bir şeyler ters gitti. Tekrar deneyin.",
+    "invalid_rows": "Dosya okunamadı.",
+    "is_admin": "Yöneticiler buradan değiştirilemez.",
+    "not_allowed": "Bunu yapamazsınız.",
+    "not_found": "Bu e-postayla hesap yok. Önce bir kez giriş yapmasını isteyin.",
+    "too_many_rows": "Gönderim başına en fazla 500 satır. Dosyayı bölün."
+  },
+  "AdminImport": {
+    "cancel": "İptal",
+    "checking": "Dosya denetleniyor…",
+    "columns": "Zorunlu sütunlar: name, category, lat, lng. İsteğe bağlı: address, bairro, cep, city, country_code, whatsapp, telefone, instagram, website, delivery, cnpj, faixa_preco, notes, osm_ref. Virgül veya noktalı virgülle ayrılır. En fazla {max} satır.",
+    "confirm": "{count} yer içe aktar",
+    "done": "{count} yer eklendi. Haritada “doğrulanmadı” olarak görünürler.",
+    "fileErrors": {
+      "empty": "Dosyada satır yok.",
+      "missing_columns": "Eksik sütunlar: {columns}",
+      "too_many_rows": "Gönderim başına en fazla {max} satır. Dosyayı bölün.",
+      "unreadable": "Dosya okunamadı."
+    },
+    "fileLabel": "CSV dosyası",
+    "importing": "İçe aktarılıyor…",
+    "intro": "Saha ekibinin listesini veya OpenStreetMap betiğinin oluşturduğu dosyayı (pnpm import:osm) yükleyin. Önce bir önizleme görürsünüz: onaylayana kadar hiçbir şey kaydedilmez.",
+    "license": "osm_ref içeren yerler OpenStreetMap’ten gelir (ODbL). Kartları kaynağa bağlantı verir.",
+    "line": "Satır {line}",
+    "nothingToAdd": "Eklenecek yeni yer yok.",
+    "outcome": {
+      "duplicate": "Aynı türden bir yer 50 m içinde: {match}",
+      "exists": "Zaten içe aktarıldı: {match}",
+      "invalid": "Hata: {reason}"
+    },
+    "reason": {
+      "contains_link": "bağlantı içeriyor",
+      "invalid_category": "bilinmeyen kategori",
+      "invalid_location": "geçersiz koordinatlar",
+      "invalid_name": "ad 2–120 karakter olmalı",
+      "invalid_osm_ref": "geçersiz osm_ref",
+      "invalid_value": "geçersiz değer"
+    },
+    "skippedTitle": "Eklenmeyecek satırlar",
+    "summary": "{add} eklenecek · {exists} zaten var · {duplicate} olası çift · {invalid} hatalı",
+    "title": "Toplu içe aktarma (CSV)"
+  },
+  "Auth": {
+    "account": "Hesabım",
+    "callbackFailed": "Bu bağlantının süresi doldu veya zaten kullanıldı. Yenisini isteyin veya aldığınız kodu kullanın.",
+    "callbackWorking": "Giriş yapılıyor…",
+    "checkEmail": "E-postanızı kontrol edin",
+    "codeLabel": "6 haneli kod",
+    "emailLabel": "E-posta adresi",
+    "genericError": "Bir şeyler ters gitti. Tekrar deneyin.",
+    "google": "Google ile devam et",
+    "intro": "Şifre yok: size e-postayla bir bağlantı ve bir kod gönderiyoruz.",
+    "invalidCode": "Yanlış veya süresi dolmuş kod.",
+    "invalidEmail": "Geçersiz e-posta adresi.",
+    "or": "veya",
+    "otherEmail": "Başka bir e-posta kullan",
+    "privacy": "Yalnızca e-postanızı istiyoruz. Uygulamada reklam veya takip yok.",
+    "requiredToAdd": "Yer eklemek için giriş yapın.",
+    "resend": "E-postayı tekrar gönder",
+    "sendLink": "Bana bağlantı gönder",
+    "sending": "Gönderiliyor…",
+    "sentTo": "{email} adresine bir bağlantı ve bir kod gönderdik. Bağlantıyı açın veya kodu buraya yazın.",
+    "signOut": "Çıkış yap",
+    "title": "Giriş yap",
+    "tooMany": "Çok fazla deneme. Birkaç dakika sonra tekrar deneyin.",
+    "verify": "Doğrula",
+    "verifying": "Denetleniyor…"
+  },
+  "Card": {
+    "access": "Nasıl girilir",
+    "accessibility": "Erişilebilirlik",
+    "addedBy": "Ekleyen: {name}",
+    "cleanliness": "Temizlik",
+    "close": "Kapat",
+    "closedDay": "Kapalı",
+    "contact": "İletişim",
+    "delivery": "Teslimat yapıyor",
+    "details": "Ayrıntıları gör",
+    "directions": "Yol tarifi",
+    "hours": "Çalışma saatleri",
+    "instagram": "Instagram",
+    "lastUpdate": "Son güncelleme: {date}",
+    "linkCopied": "Bağlantı kopyalandı",
+    "noRatings": "Henüz değerlendirme yok.",
+    "noTranslation": "Dilinizde çeviri yok.",
+    "notes": "Notlar",
+    "phone": "Telefon",
+    "photos": "Fotoğraflar",
+    "priceRange": "Fiyat aralığı: {range}",
+    "ratingCount": "{count, plural, one {# oy} other {# oy}}",
+    "ratingValue": "5 üzerinden {value}",
+    "ratings": "Değerlendirmeler",
+    "safety": "Güven hissi",
+    "share": "Paylaş",
+    "sourceOsm": "Kaynak: <link>OpenStreetMap katılımcıları</link> (ODbL)",
+    "today": "Bugün",
+    "volunteer": "Gönüllü",
+    "website": "Web sitesi",
+    "whatsapp": "WhatsApp"
+  },
+  "Categories": {
+    "academia": "Spor salonu",
+    "banco": "Banka",
+    "clinica_saude": "Klinik / sağlık",
+    "construcao": "Yapı malzemeleri",
+    "diarista_limpeza": "Temizlikçi / ev işleri",
+    "eletricista": "Elektrikçi",
+    "encanador": "Tesisatçı",
+    "farmacia": "Eczane",
+    "hotel_pousada": "Otel / pansiyon",
+    "lanchonete": "Büfe / atıştırmalık",
+    "loja_geral": "Dükkân",
+    "loja_roupas": "Giyim mağazası",
+    "mercado_supermercado": "Market / süpermarket",
+    "oficina_mecanica": "Oto tamircisi",
+    "outro": "Diğer",
+    "padaria": "Fırın",
+    "pet": "Pet shop / veteriner",
+    "restaurante": "Restoran",
+    "salao_beleza": "Güzellik salonu",
+    "servicos_gerais": "Genel hizmetler"
+  },
+  "City": {
+    "count": "{count, plural, one {# yer} other {# yer}} topluluk tarafından eklendi",
+    "description": "{city} şehrinde {count, plural, one {# dükkân veya hizmet} other {# dükkân ve hizmet}}: restoranlar, fırınlar, eczaneler, tamirciler ve daha fazlası; adres ve çalışma saatleriyle.",
+    "empty": "Burada henüz kayıtlı yer yok.",
+    "mapLabel": "{city} yer haritası",
+    "openMap": "Haritada aç",
+    "otherCities": "Diğer şehirler",
+    "title": "{city} şehrinde dükkânlar ve hizmetler"
+  },
+  "Community": {
+    "approve": "Onayla",
+    "cancel": "İptal",
+    "confirmTitle": "Bu yer hâlâ orada mı?",
+    "confirmedRecently": "Son 30 gün içinde görüşünüzü bildirdiniz.",
+    "edit": "Düzenle",
+    "emptyValue": "(boş)",
+    "fields": {
+      "address": "Adres",
+      "bairro": "Mahalle",
+      "category": "Tür",
+      "cep": "Posta kodu",
+      "city": "Şehir",
+      "cnpj": "CNPJ",
+      "delivery": "Teslimat",
+      "directions": "Nasıl girilir",
+      "faixa_preco": "Fiyat aralığı",
+      "hours": "Gün gün saatler",
+      "hours_type": "Saatler",
+      "instagram": "Instagram",
+      "location": "Konum",
+      "name": "Ad",
+      "notes": "Notlar",
+      "telefone": "Telefon",
+      "website": "Web sitesi",
+      "whatsapp": "WhatsApp"
+    },
+    "hoursChanged": "Saatler değişti",
+    "locationChanged": "İğne taşındı",
+    "no": "Hayır",
+    "noLongerValid": "Artık yok",
+    "rate": "Değerlendir",
+    "rateTitle": "Değerlendirmeniz",
+    "ratingIncomplete": "Her ölçüt için bir puan seçin.",
+    "ratingSaved": "Değerlendirme kaydedildi. Teşekkürler!",
+    "reasons": {
+      "closed_permanently": "Kalıcı olarak kapalı",
+      "inappropriate_photo": "Uygunsuz fotoğraf",
+      "other": "Diğer",
+      "private_home": "Özel bir ev",
+      "spam": "Spam",
+      "wrong_info": "Yanlış bilgi",
+      "wrong_location": "Yanlış konum"
+    },
+    "reject": "Reddet",
+    "report": "Şikâyet et",
+    "reportDetails": "Ayrıntılar (isteğe bağlı)",
+    "reportSent": "Teşekkürler, bir moderatör bakacak.",
+    "reportTitle": "Sorun bildir",
+    "saveRating": "Değerlendirmeyi kaydet",
+    "sendReport": "Gönder",
+    "sending": "Gönderiliyor…",
+    "signInToHelp": "Onaylamak, değerlendirmek veya düzenlemek için giriş yapın.",
+    "stars": "{count, plural, one {# yıldız} other {# yıldız}}",
+    "stillValid": "Hâlâ orada",
+    "suggestedBy": "Öneren: {name}",
+    "suggestionsIntro": "Bu yeri onayladınız: bu önerileri denetlemeye yardım edin.",
+    "suggestionsTitle": "Önerilen değişiklikler",
+    "thanksConfirm": "Teşekkürler! Onayınız başkalarına yardımcı oluyor.",
+    "thanksNegative": "Bize bildirdiğiniz için teşekkürler.",
+    "voteRecorded": "Teşekkürler, oyunuz kaydedildi.",
+    "yes": "Evet"
+  },
+  "CommunityErrors": {
+    "already_confirmed": "Bu yer hakkında son 30 gün içinde zaten görüş bildirdiniz.",
+    "already_reported": "Bu sorunu zaten bildirdiniz.",
+    "contains_link": "Metinde bağlantılara izin verilmez.",
+    "generic": "Bir şeyler ters gitti. Tekrar deneyin.",
+    "muted": "Hesabınız geçici olarak kısıtlandı.",
+    "no_changes": "Hiçbir şeyi değiştirmediniz.",
+    "not_allowed": "Bunu yapamazsınız.",
+    "not_authenticated": "Oturumunuzun süresi doldu. Tekrar giriş yapın.",
+    "not_found": "Bu yer artık yok.",
+    "offline": "Bağlantı yok.",
+    "own_place": "Eklediğiniz bir yeri onaylayamazsınız.",
+    "rate_limited": "Günlük sınıra ulaşıldı. Yarın tekrar deneyin."
+  },
+  "Edit": {
+    "applied": "Değişiklikler yayımlandı. Teşekkürler!",
+    "backToPlace": "Yere dön",
+    "introMember": "Değişiklikleriniz öneri olarak gönderilir ve yayımlanmadan önce topluluk tarafından denetlenir.",
+    "introTrusted": "Güvenilir üye: değişiklikleriniz hemen yayımlanır (geçmiş saklanır).",
+    "moveMap": "Konum yanlışsa haritayı hareket ettirin.",
+    "save": "Değişiklikleri kaydet",
+    "saving": "Kaydediliyor…",
+    "suggested": "Teşekkürler! Öneriniz denetlenecek.",
+    "title": "Yeri düzenle"
+  },
+  "Filters": {
+    "apply": "Sonuçları göster",
+    "button": "Filtreler",
+    "buttonCount": "Filtreler ({count})",
+    "categories": "Yer türü",
+    "chips": { "label": "Hızlı filtreler" },
+    "close": "Filtreleri kapat",
+    "includeClosed": "Kapalı yerleri göster",
+    "openNow": "Şimdi açık",
+    "other": "Diğer",
+    "reset": "Sıfırla",
+    "title": "Filtreler",
+    "verifiedOnly": "Yalnızca doğrulanmış yerler"
+  },
+  "Footer": { "label": "Site bağlantıları", "source": "Kaynak kodu" },
+  "Guidelines": {
+    "description": "Em Itabira’ya ne eklenebilir ve harita nasıl güvenilir tutulur.",
+    "sections": {
+      "accuracy": {
+        "body": "- Bildiğinizi veya gördüğünüzü yazın; emin değilseniz “Bilmiyorum”u seçin.\n- Bilgileri kısa ve net tutun: adres, mahalle, telefon.\n- Bir yer kapandıysa veya bir şey yanlışsa “Artık yok” deyin veya düzenleme önerin.",
+        "title": "Doğru ve güncel bilgiler"
+      },
+      "homes": {
+        "body": "Haritadaki her yer herkese açıktır. Herkesin güvenliği için asla özel bir ev, kişisel bir adres veya yalnızca arkadaşlara ve aileye açık bir yer eklemeyin. Görürseniz “Şikâyet et”i kullanın: moderatörler onu gizler.",
+        "title": "Özel ev yok"
+      },
+      "license": {
+        "body": "Eklediğiniz veya düzenlediğiniz yer bilgileri Em Itabira’nın açık veritabanının parçası olur ve Açık Veritabanı Lisansı (ODbL 1.0) altında paylaşılır. Bu yüzden başka haritalardan veya sitelerden bilgi kopyalamayın: bildiğinizi veya gördüğünüzü yazın.",
+        "title": "Katkıların lisansı"
+      },
+      "moderation": {
+        "body": "Moderatörler gönüllüdür. Şikâyetleri, düzenleme önerilerini ve fotoğrafları inceler, bir yeri kapatabilir veya gizleyebilir. Her moderasyon işlemi kaydedilir.",
+        "title": "Moderasyon"
+      },
+      "photos": {
+        "body": "Yalnızca dükkânın cephesinin, girişin veya içinin fotoğraflarını yükleyin. Yüz, kişisel bilgi veya plaka gösteren fotoğraflar reddedilir. Her fotoğraf yayımlanmadan önce bir moderatör tarafından denetlenir.",
+        "title": "Fotoğraflar"
+      },
+      "respect": {
+        "body": "Em Itabira bir topluluk projesidir. Reklamlar, bağlantılar, incitici veya ayrımcı içerikler kaldırılır. Kuralları tekrar tekrar ihlal eden hesaplar bir süre sessize alınabilir.",
+        "title": "Saygı"
+      },
+      "what": {
+        "body": "Itabira’da halka açık her dükkân veya hizmet sağlayıcı: restoranlar, büfeler, fırınlar, süpermarketler, eczaneler, klinikler, tamirciler, kuaförler, oteller ve pansiyonlar, bankalar, spor salonları, mağazalar ve genel hizmetler.",
+        "title": "Ne eklenebilir?"
+      }
+    },
+    "title": "Topluluk kuralları"
+  },
+  "Install": {
+    "appName": "Em Itabira",
+    "body": "Em Itabira’yı ana ekranınıza ekleyin: bir uygulama gibi açılır ve çevrimdışı bile çalışır.",
+    "install": "Yükle",
+    "ios": "iPhone’da: “Paylaş”a, ardından “Ana Ekrana Ekle”ye dokunun.",
+    "later": "Sonra",
+    "title": "Em Itabira’yı yükle"
+  },
+  "List": {
+    "collapse": "Listeyi daralt",
+    "count": "{count, plural, =0 {Yer yok} one {# yer} other {# yer}}",
+    "empty": "Yakında henüz yer yok. Bir yer biliyor musunuz? Ekleyin, başkaları da yararlansın.",
+    "emptyFiltered": "Bu filtrelere uyan yer yok.",
+    "expand": "Listeyi göster",
+    "title": "Yakındaki yerler"
+  },
+  "LocaleSwitcher": {
+    "label": "Dil",
+    "names": {
+      "en": "English",
+      "fr": "Français",
+      "pt-BR": "Português (Brasil)",
+      "tr": "Türkçe"
+    }
+  },
+  "Map": {
+    "attributionData": "Veri kaynağı:",
+    "dismiss": "Mesajı kapat",
+    "error": "Yerler yüklenemedi. Bağlantınızı kontrol edin.",
+    "label": "Dükkân ve hizmet haritası",
+    "loading": "Yerler yükleniyor…",
+    "locationUnavailable": "Konum alınamadı: harita Itabira’ya ortalandı.",
+    "myLocation": "Konumum",
+    "tooMany": "Bu bölgedeki her yeri görmek için yakınlaştırın."
+  },
+  "Menu": {
+    "about": "Hakkında",
+    "close": "Menüyü kapat",
+    "guidelines": "Topluluk kuralları",
+    "map": "Harita",
+    "open": "Menüyü aç",
+    "privacy": "Gizlilik",
+    "promise": "Ücretsiz, reklamsız, takipsiz.",
+    "tagline": "Itabira’nın dükkânları ve hizmetleri, yakınınızda.",
+    "title": "Menü"
+  },
+  "Metadata": {
+    "description": "Itabira-MG’nin dükkân ve hizmet sağlayıcılarının topluluk haritası: restoranlar, fırınlar, eczaneler, tamirciler ve çok daha fazlası.",
+    "ogAlt": "Em Itabira — Itabira-MG dükkân ve hizmetleri",
+    "title": "Em Itabira — Itabira-MG dükkân ve hizmetleri"
+  },
+  "Moderation": {
+    "accept": "Çöz",
+    "after": "Sonra",
+    "approve": "Onayla",
+    "approvedSuggestion": "Onaylanmış öneri",
+    "before": "Önce",
+    "by": "Gönderen: {name}",
+    "confirmations": "{count, plural, =0 {Onay yok} one {# onay} other {# onay}}",
+    "directEdit": "Doğrudan düzenleme",
+    "dismiss": "Yok say",
+    "done": "Bitti.",
+    "empty": "Burada incelenecek bir şey yok. Teşekkürler!",
+    "error": "Liste yüklenemedi.",
+    "hide": "Gizle",
+    "link": "Moderasyon paneli",
+    "loading": "Yükleniyor…",
+    "makeCover": "Kapak yap",
+    "markClosed": "Kalıcı olarak kapalı",
+    "mute": "7 gün sessize al",
+    "notAllowed": "Bu sayfa yalnızca moderatörler içindir.",
+    "openPlace": "Yeri gör",
+    "photoAlt": "{name} için bekleyen fotoğraf",
+    "placeStatus": "Durum: {status}",
+    "reject": "Reddet",
+    "rejectReason": "Red nedeni (isteğe bağlı)",
+    "reopen": "Hâlâ açık (doğrulanmış)",
+    "revert": "Bu değişikliği geri al",
+    "tabs": {
+      "maybe_closed": "Belki kapalı",
+      "photos": "Fotoğraflar",
+      "reports": "Şikâyetler",
+      "suggestions": "Öneriler",
+      "unverified": "Doğrulanmamış"
+    },
+    "title": "Moderasyon",
+    "verify": "Doğrula"
+  },
+  "ModerationErrors": {
+    "cannot_revert": "Bu değişiklik geri alınamaz.",
+    "generic": "Bir şeyler ters gitti. Tekrar deneyin.",
+    "not_allowed": "Burada bunu yapamazsınız.",
+    "not_found": "Bu öğe zaten ele alındı.",
+    "too_many_photos": "Bu yerde zaten 10 fotoğraf var."
+  },
+  "NotFound": { "back": "Ana sayfaya dön", "title": "Sayfa bulunamadı" },
+  "Offline": {
+    "banner": "Çevrimdışı – kaydedilmiş veriler gösteriliyor (son güncelleme: {date})",
+    "bannerNoData": "Çevrimdışı",
+    "notSaved": "Bu yer bu cihazda daha önce açılmadı: çevrimdışı kullanılamaz.",
+    "pending": "{count, plural, one {# öğe gönderilmeyi bekliyor} other {# öğe gönderilmeyi bekliyor}}",
+    "queuedPhotos": "Fotoğraflar çevrimdışı gönderilemez; yer sayfasından sonra ekleyin.",
+    "queuedPlace": "Çevrimdışısınız: yer bu cihazda saklanır ve bağlantı gelince gönderilir.",
+    "queuedRating": "Çevrimdışı: değerlendirmeniz bağlantı gelince gönderilir.",
+    "queuedVote": "Çevrimdışı: yanıtınız bağlantı gelince gönderilir.",
+    "syncFailed": "Bekleyen bir öğe reddedildi: {reason}",
+    "synced": "Bağlantı gelince {count, plural, one {# öğe gönderildi} other {# öğe gönderildi}}."
+  },
+  "Open": {
+    "always": "7/24 açık",
+    "closed": "Kapalı",
+    "closedOpensOn": "Kapalı · {day} {time} açılır",
+    "closedOpensToday": "Kapalı · {time} açılır",
+    "open": "Açık",
+    "openUntil": "Açık · {time} kadar",
+    "unknown": "Saatler bilinmiyor"
+  },
+  "Photos": {
+    "add": "Fotoğraf ekle",
+    "alt": "{name} fotoğrafı",
+    "choose": "Fotoğraf seç",
+    "generic": "Yükleme başarısız oldu. Tekrar deneyin.",
+    "isCover": "Kapak",
+    "makeCover": "Kapak yap",
+    "moveEarlier": "Öne taşı",
+    "moveLater": "Geri taşı",
+    "muted": "Hesabınız geçici olarak kısıtlandı.",
+    "privacy": "Fotoğraftaki GPS konumu ve diğer veriler, yüklenmeden önce cihazınızda kaldırılır.",
+    "processing": "Fotoğraf hazırlanıyor…",
+    "rate_limited": "Günde 20 fotoğraf sınırına ulaştınız.",
+    "remove": "Fotoğrafı kaldır",
+    "selected": "{count, plural, one {# fotoğraf seçildi} other {# fotoğraf seçildi}}",
+    "unsupported": "Bu görüntü biçimi desteklenmiyor.",
+    "uploadFailed": "Yer kaydedildi ama fotoğraflar yüklenemedi. Yer sayfasından ekleyin.",
+    "uploaded": "Teşekkürler! Fotoğraf bir moderatör onaylayınca görünür.",
+    "warning": "Lütfen yüz, kişisel bilgi veya plaka gösteren fotoğraflar yüklemeyin.",
+    "wizardHint": "Fotoğraflar yer kaydedildikten sonra yüklenir."
+  },
+  "PlaceDetail": {
+    "backToMap": "Haritaya dön",
+    "cityLink": "{city} şehrinde daha fazla yer",
+    "error": "Bu yer yüklenemedi. Bağlantınızı kontrol edin.",
+    "loading": "Yükleniyor…",
+    "notFound": "Bu yer yok veya kaldırıldı.",
+    "showOnMap": "Haritada göster"
+  },
+  "PlaceModeration": {
+    "confirmHide": "Bu yer gizlensin mi? Haritadan, aramadan ve şehir sayfasından çıkar. Moderatörler görmeye devam eder ve geri getirebilir.",
+    "current": "Durum: {status}",
+    "done": "Kaydedildi.",
+    "onlyModerators": "Bu kısmı yalnızca moderatörler görür.",
+    "title": "Moderasyon",
+    "unhide": "Göster"
+  },
+  "Privacy": {
+    "description": "Em Itabira hangi verileri toplar, hangilerini toplamaz ve haklarınız nelerdir.",
+    "sections": {
+      "controller": {
+        "body": "Em Itabira, {controller} tarafından yürütülen bir topluluk projesidir. İletişim: {email}",
+        "title": "Veri sorumlusu"
+      },
+      "cookies": {
+        "body": "Cihazınızda yalnızca gerekeni saklarız: oturumunuz, diliniz, ayarlarınız ve çevrimdışı kullanım için yakın zamanda görüntülenen yerler. Vercel, siteyi botlardan korumak için bir güvenlik çerezi koyabilir. Takip çerezi olmadığından onay başlığı gerekmez.",
+        "title": "Çerezler ve yerel depolama"
+      },
+      "data": {
+        "body": "- Hesap: e-posta adresiniz (veya Google hesabınızınki) ve isterseniz bir görünen ad.\n- Katkılar: eklediğiniz yerler, onaylar, değerlendirmeler, düzenleme önerileri, fotoğraflar ve şikâyetler. Hesabınıza bağlıdırlar.\n- Teknik kayıtlar: barındırma sağlayıcılarımız güvenlik için kısa süreli istek kayıtları (IP adresleri gibi) tutabilir.",
+        "title": "Topladığımız veriler"
+      },
+      "notCollected": {
+        "body": "- Konumunuz asla sunucumuza gönderilmez veya saklanmaz. Yakındaki yerler cihazınızda sıralanır; istediğimiz harita alanı yaklaşık 100 m’ye yuvarlanır.\n- İstisna: bir yer eklerken haritada seçtiğiniz nokta, yeri kaydetmek ve adresini bulmak için gönderilir. Konum erişimine izin verdiyseniz harita bulunduğunuz yerde açılır.\n- Ayarlarınız ve seçtiğiniz şehir cihazınızda kalır.\n- Uygulamada analiz, reklam veya takip aracı yoktur (giriş e-postaları için “Hizmet sağlayıcılar”a bakın). Verileriniz asla satılmaz veya paylaşılmaz.",
+        "title": "Toplamadıklarımız"
+      },
+      "processors": {
+        "body": "- Supabase (veritabanı, giriş, fotoğraflar): sunucular São Paulo, Brezilya’da.\n- Vercel: site barındırma ve güvenlik.\n- Brevo: giriş e-postalarını gönderir. Brevo, e-postanın açıldığını ve bağlantıya tıklandığını kaydedebilir. Bu verileri reklam veya profil oluşturma için kullanmıyoruz. Tıklamak yerine 6 haneli kodu yazabilirsiniz.\n- OpenFreeMap (harita karoları) ve OpenStreetMap Nominatim (adres arama): gösterilen harita alanını, aradığınız metni veya yer eklerken seçtiğiniz noktayı alırlar. Her istekte olduğu gibi IP adresinizi de görürler.\n- Google, yalnızca Google ile giriş yapmayı seçerseniz.",
+        "title": "Hizmet sağlayıcılar"
+      },
+      "public": {
+        "body": "Eklediğiniz yerler, onaylanmış fotoğraflar ve görünen adınız herkese açıktır. E-posta adresiniz asla gösterilmez.",
+        "title": "Herkese açık olanlar"
+      },
+      "purpose": {
+        "body": "Hesap verileri hizmeti sunmak için kullanılır: giriş yapmak, katkılarınıza kredi vermek, kötüye kullanımı önlemek (LGPD, mad. 7, I ve IX). Hesap isteğe bağlıdır: harita hesapsız çalışır.",
+        "title": "Amaç ve yasal dayanak"
+      },
+      "retention": {
+        "body": "Verileriniz hesabınızı silene kadar saklanır. Kişisel verileriniz o zaman silinir; eklediğiniz yerler ve onaylanmış fotoğraflarınız adınız olmadan haritada kalır (“Gönüllü”). Düzenleme önerileriniz ve şikâyetleriniz de hesabınıza bağlı olmadan kalır. Bir fotoğrafın kaldırılması için bize yazın.",
+        "title": "Verileri ne kadar saklıyoruz"
+      },
+      "rights": {
+        "body": "Profilinizden verilerinizi indirebilir (JSON) ve hesabınızı silebilirsiniz. LGPD kapsamındaki erişim, düzeltme, silme, itiraz ve diğer haklarınız için bize yazın: {email}. Ayrıca Ulusal Veri Koruma Otoritesi’ne (ANPD, gov.br/anpd) şikâyette bulunabilirsiniz.",
+        "title": "Haklarınız"
+      }
+    },
+    "title": "Gizlilik politikası",
+    "updated": "Son güncelleme: 8 Aralık 2026"
+  },
+  "Profile": {
+    "contributions": "{count, plural, =0 {Henüz kabul edilmiş katkı yok} one {# kabul edilmiş katkı} other {# kabul edilmiş katkı}}",
+    "displayName": "Görünen ad (isteğe bağlı)",
+    "displayNameHint": "“{fallback}” olarak görünmek için boş bırakın.",
+    "displayNameInvalid": "En fazla 60 karakter, bağlantı yok.",
+    "email": "E-posta",
+    "language": "Tercih edilen dil",
+    "loadError": "Profiliniz yüklenemedi. Çıkış yapıp tekrar giriş yapın.",
+    "myPlaces": "Eklediğim yerler",
+    "noPlaces": "Henüz yer eklemediniz.",
+    "save": "Kaydet",
+    "saveError": "Kaydedilemedi. Tekrar deneyin.",
+    "saved": "Kaydedildi.",
+    "saving": "Kaydediliyor…",
+    "title": "Profilim",
+    "volunteerName": "Gönüllü #{number}",
+    "welcome": "Hoş geldiniz! Başkalarının sizi nasıl göreceğini seçin."
+  },
+  "ProfileData": {
+    "cancel": "İptal",
+    "delete": "Hesabımı sil",
+    "deleteConfirm": "Hesabınız kalıcı olarak silinsin mi? Bu geri alınamaz.",
+    "deleteConfirmButton": "Evet, sil",
+    "deleteError": "Silme başarısız oldu. Tekrar deneyin.",
+    "deleteHint": "Kişisel verileriniz silinir. Eklediğiniz yerler “Gönüllü” olarak gösterilerek kalır.",
+    "deleting": "Siliniyor…",
+    "download": "Verilerimi indir",
+    "downloadError": "İndirme başarısız oldu. Tekrar deneyin.",
+    "downloadHint": "Em Itabira’nın sizin hakkınızda bildiği her şeyi içeren bir JSON dosyası.",
+    "title": "Verilerim"
+  },
+  "RootRedirect": { "choose": "Dilinizi seçin" },
+  "Search": {
+    "addresses": "Adresler",
+    "attribution": "Adresler © OpenStreetMap",
+    "clear": "Aramayı temizle",
+    "label": "Ara",
+    "noResults": "Sonuç yok.",
+    "placeholder": "Yer veya adres",
+    "places": "Yerler",
+    "searching": "Aranıyor…"
+  },
+  "StaticPage": { "contact": "Şu adrese yazın: {email}" },
+  "Status": {
+    "closed": "Kalıcı olarak kapalı",
+    "hidden": "Gizli",
+    "maybe_closed": "Kapalı olabilir",
+    "stale": "Uzun süredir doğrulanmadı",
+    "unverified": "Doğrulanmadı",
+    "verified": "Doğrulandı",
+    "verifiedAgo": "Doğrulandı · {ago}"
+  }
+}
