@@ -39,7 +39,7 @@ export function PlaceDetailView({ id }: { id: string }) {
     <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 py-4">
       <nav className="flex items-center justify-between gap-2">
         <Link
-          href="/"
+          href="/mapa"
           className={cn(buttonVariants({ variant: "ghost" }), "h-11 px-3")}
         >
           <ArrowLeft aria-hidden="true" className="rtl:rotate-180" />
