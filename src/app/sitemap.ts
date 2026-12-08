@@ -6,7 +6,7 @@ import { languageAlternates } from "@/lib/seo";
 // Static export: generated once per build (the nightly build refreshes it, SPEC 2.1).
 export const dynamic = "force-static";
 
-const STATIC_PATHS = ["", "/about", "/guidelines", "/privacy"];
+const STATIC_PATHS = ["", "/mapa", "/about", "/guidelines", "/privacy"];
 
 /** Every public page × language, with hreflang alternates (SPEC 8.1). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
