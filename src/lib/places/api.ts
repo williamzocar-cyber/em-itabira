@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { roundBbox, type Bbox } from "@/lib/geo";
+import { roundBbox, type Bbox, type LngLat } from "@/lib/geo";
 import {
   isNetworkError,
   loadAreas,
@@ -56,6 +56,33 @@ export async function fetchPlacesInBbox(
     reportSavedData(savedAt ?? Date.now());
     return pins;
   }
+}
+
+/** A nearby_places row: a light pin plus its distance to the origin. */
+export const nearbyPlaceSchema = placePinSchema.extend({
+  distance_m: z.number(),
+});
+export type NearbyPlace = z.infer<typeof nearbyPlaceSchema>;
+
+/**
+ * Nearest places to a point (RPC nearby_places, default 5 km). Used by the
+ * landing page's "near you" section; the map screen keeps using the bbox RPC.
+ */
+export async function fetchNearbyPlaces(
+  point: LngLat,
+  radiusM = 5000,
+  limit = 12,
+): Promise<NearbyPlace[]> {
+  const { data, error } = await getSupabase().rpc("nearby_places", {
+    lat: point.lat,
+    lng: point.lng,
+    radius_m: radiusM,
+    result_limit: limit,
+    categories: null,
+    filters: {},
+  });
+  if (error) throw error;
+  return z.array(nearbyPlaceSchema).parse(data);
 }
 
 /** Place card data, with the same offline fallback (cards opened before). */
