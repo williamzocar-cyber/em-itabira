@@ -12,6 +12,7 @@ import {
 import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { FiltersDialog } from "@/components/filters/filters-dialog";
 import { AccountButton } from "@/components/auth/account-button";
 import { PlaceCard } from "@/components/places/place-card";
@@ -72,6 +73,26 @@ export function HomeScreen() {
   } | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const [mapAvailable, setMapAvailable] = useState(true);
+
+  // ?lat&lng from the landing page ("near me" / an address search): centre
+  // the map on that point once, instead of the Itabira centre. Same
+  // render-time adjustment pattern as the ?place focus below.
+  const searchParams = useSearchParams();
+  const [focusedFromParams, setFocusedFromParams] = useState(false);
+  if (!focusedFromParams) {
+    const lat = Number(searchParams.get("lat") ?? "");
+    const lng = Number(searchParams.get("lng") ?? "");
+    if (Number.isFinite(lat) && Number.isFinite(lng)) {
+      setFocusedFromParams(true);
+      const point = { lat, lng };
+      setUserLocation(point);
+      setFocus((prev) => ({
+        point,
+        zoom: 15,
+        key: (prev?.key ?? 0) + 1,
+      }));
+    }
+  }
   // MapLibre is the heaviest part of the app (~300 KB, WebGL setup). Start it
   // only after the screen around it has painted, so text and buttons show and
   // respond first (SPEC 13 performance target).
