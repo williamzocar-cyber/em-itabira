@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <body
+    style="
+      font-family:
+        system-ui,
+        -apple-system,
+        Segoe UI,
+        sans-serif;
+      color: #111827;
+      line-height: 1.5;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 24px;
+    "
+  >
+    <p style="font-weight: 600; color: #0f766e; margin: 0 0 16px">Em Itabira</p>
+
+    <p lang="pt-BR" style="margin: 0 0 4px">Seu código de acesso:</p>
+    <p lang="fr" style="margin: 0 0 4px">Votre code de connexion :</p>
+    <p lang="tr" style="margin: 0 0 4px">Giriş kodun:</p>
+    <p lang="en" style="margin: 0 0 12px">Your sign-in code:</p>
+
+    <p
+      style="
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: 6px;
+        margin: 0 0 24px;
+      "
+    >
+      {{ .Token }}
+    </p>
+
+    <p style="margin: 0 0 24px">
+      <a
+        href="{{ .ConfirmationURL }}"
+        style="
+          display: inline-block;
+          background: #0f766e;
+          color: #ffffff;
+          padding: 12px 20px;
+          border-radius: 8px;
+          text-decoration: none;
+          font-weight: 600;
+        "
+      >
+        Se connecter · Giriş yap · Sign in
+      </a>
+    </p>
+
+    <p lang="fr" style="font-size: 13px; color: #6b7280; margin: 0 0 4px">
+      Si vous n’avez rien demandé, ignorez cet e-mail.
+    </p>
+    <p lang="tr" style="font-size: 13px; color: #6b7280; margin: 0 0 4px">
+      Bu isteği sen yapmadıysan bu e-postayı yok say.
+    </p>
+    <p lang="en" style="font-size: 13px; color: #6b7280; margin: 0">
+      If you didn’t ask for this, you can ignore this email.
+    </p>
+  </body>
+</html>
