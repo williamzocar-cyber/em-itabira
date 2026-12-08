@@ -2,6 +2,7 @@
 
 import {
   CircleUserRound,
+  Home as HomeIcon,
   Info,
   KeyRound,
   LockKeyhole,
@@ -115,7 +116,10 @@ export function AppMenu({
 
       <nav aria-label={t("title")} className="flex-1 overflow-y-auto px-3">
         <ul className="flex flex-col gap-0.5">
-          <MenuLink href="/" icon={<MapIcon />} current onNavigate={onClose}>
+          <MenuLink href="/" icon={<HomeIcon />} onNavigate={onClose}>
+            {t("home")}
+          </MenuLink>
+          <MenuLink href="/mapa" icon={<MapIcon />} onNavigate={onClose}>
             {t("map")}
           </MenuLink>
           <MenuLink href="/add" icon={<Plus />} onNavigate={onClose}>
