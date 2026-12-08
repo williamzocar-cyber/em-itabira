@@ -1,0 +1,49 @@
+name: Nightly build
+
+# SPEC 2.1: every night at 03:00 Europe/Paris, ask Cloudflare Pages to rebuild the
+# site so new places, city pages, the sitemap and JSON-LD reach search engines
+# within a day. The build reads from Supabase, which also keeps the free project
+# from pausing.
+# GitHub cron runs in UTC: 01:00 UTC is 03:00 in summer, 02:00 UTC in winter.
+# Both run; only the one that is 03:xx in Paris triggers the build.
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+    - cron: "0 2 * * *"
+  workflow_dispatch: # "Run workflow" button for a manual rebuild
+
+permissions: {}
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger the Cloudflare Pages deploy hook
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          # Pasted secrets often carry a trailing newline, spaces or quotes.
+          DEPLOY_HOOK=$(printf '%s' "$DEPLOY_HOOK" | tr -d "[:space:]\"'")
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "::warning::Secret CLOUDFLARE_DEPLOY_HOOK is not set (see docs/DEPLOY.md)."
+            exit 0
+          fi
+          # Only the run that lands in the 03:xx Paris hour builds; the other one is
+          # 02:xx (winter) or 04:xx (summer) and stops here.
+          hour=$(TZ=Europe/Paris date +%H)
+          if [ "$EVENT" = "schedule" ] && [ "$hour" != "03" ]; then
+            echo "It is ${hour}h in Paris: the other scheduled run does the build."
+            exit 0
+          fi
+          case "$DEPLOY_HOOK" in
+            https://api.cloudflare.com/*) ;;
+            *)
+              echo "::error::CLOUDFLARE_DEPLOY_HOOK must be the full https://api.cloudflare.com/... URL (see docs/DEPLOY.md)."
+              exit 1
+              ;;
+          esac
+          curl --fail --silent --show-error -X POST "$DEPLOY_HOOK" > /dev/null
+          echo "Cloudflare Pages build triggered."
