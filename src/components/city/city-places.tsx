@@ -55,7 +55,7 @@ export function CityPlaces({
         </LazyMount>
       )}
       <Link
-        href="/"
+        href="/mapa"
         className={cn(
           buttonVariants({ variant: "outline" }),
           "h-11 self-start px-4",
